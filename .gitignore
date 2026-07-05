@@ -1,0 +1,24 @@
+# Model files (too large for GitHub, share via release/Drive link instead)
+*.keras
+*.h5
+
+# Data
+data/
+*.jpg
+*.jpeg
+*.png
+!screenshots/*.png
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Kaggle credentials — NEVER commit these
+kaggle.json
+*.kaggle/
+
+# OS files
+.DS_Store
+Thumbs.db
