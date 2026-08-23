@@ -96,30 +96,6 @@ running on `http://127.0.0.1:8000`.
 the alphabetical folder order printed by the notebook — get this backwards and every
 prediction will be flipped.
 
-## Step 4 — Deploy for free (optional but strong for your resume)
-
-- **Hugging Face Spaces** (easiest): create a Space, choose "Docker" or "Gradio" SDK,
-  push `app/` contents.
-- **Render.com**: free web service, point it at `app.py`, add a `Dockerfile` if needed.
-
-## What to say about this project in interviews
-
-- "I used transfer learning with EfficientNetB0 rather than training from scratch,
-  which improved accuracy and reduced training time."
-- "I evaluated with sensitivity/specificity/ROC-AUC because accuracy alone is misleading
-  on imbalanced medical datasets."
-- "I added Grad-CAM so the model's decisions are interpretable — a real requirement for
-  clinical AI trust, not just a nice-to-have."
-- "I flagged low-confidence predictions instead of forcing a binary output — that's a
-  safety-conscious design choice for a diagnostic tool."
-- (If you do the optional cross-dataset test) "I validated on a second, independent
-  dataset to check the model generalizes rather than overfitting to one dataset's
-  imaging style."
-
-- "I added an actionable triage layer on top of the raw classification — real screening tools need to say what to *do*, not just what the model thinks, so I mapped prediction + confidence into concrete recommendations."
-- "I built a batch screening mode because real deployments (like a community screening camp) process many patients at once and need to prioritize the highest-risk cases first, not process them in upload order."
-- "I checked model calibration with a reliability diagram and Brier score — a model can be accurate but still overconfident, which matters a lot when confidence thresholds drive real triage decisions."
-
 ## Future scope (from your original report, still valid)
 
 - Multi-modal integration (combine with OCT or visual field data)
